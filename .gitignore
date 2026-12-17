@@ -1,0 +1,8 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+lab/airflow/logs/
+lab/data/
+*.log
+.DS_Store
